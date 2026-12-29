@@ -1,50 +1,70 @@
-# Iris Classification – Supervised Machine Learning
+# Iris Flower Classification
 
-## Project Overview
+A machine learning classification project that predicts the species of an Iris flower based on its physical measurements.
 
-This project implements supervised machine learning classification using the Iris dataset. It compares Logistic Regression and Decision Tree classifiers to evaluate their predictive performance.
+## Features
 
-## Objectives
+- Exploratory Data Analysis (EDA) and data visualization.
+- Data preprocessing and feature standardization.
+- Train-test splitting for model evaluation.
+- Implementation of Logistic Regression and Decision Tree Classifier.
+- Model evaluation using Accuracy, Precision, Recall, and F1-score.
+- Confusion matrix visualization.
+- Decision boundary visualization.
+- Comparison of classification model performance.
 
-- Explore and understand the Iris dataset.
-- Perform feature scaling using StandardScaler.
-- Split the dataset into training (80%) and testing (20%) sets.
-- Train Logistic Regression and Decision Tree models.
-- Evaluate models using Accuracy, Precision, Recall, and F1-score.
-- Visualize confusion matrices and decision boundaries.
-
-## Technologies Used
+## Tools used
 
 - Python
-- Pandas & NumPy
-- Matplotlib & Seaborn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Scikit-learn
 - Jupyter Notebook
 
-## Files
+## How to run
 
-- `iris_classification.ipynb` – Complete implementation, evaluation, and visualizations.
-- `requirements.txt` – Project dependencies.
+1. Clone the repository:
 
-## Execution
+   ```bash
+   git clone <your repository link>
+   ```
 
-Install dependencies:
+2. Navigate to the project directory:
 
-```bash
-pip install -r requirements.txt
-```
+   ```bash
+   cd Internship-Projects/01_Iris_Classification
+   ```
 
-Open `iris_classification.ipynb` in Jupyter Notebook or VS Code and execute all cells.
+3. Install dependencies:
 
-## Dataset
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Iris benchmark dataset from Scikit-learn.
+4. Launch Jupyter Notebook:
 
-## Models
+   ```bash
+   jupyter notebook
+   ```
 
-1. Logistic Regression
-2. Decision Tree Classifier
+5. Open and run `iris_classification.ipynb`.
 
-## Evaluation Metrics
+## Example
 
-Accuracy, Precision, Recall, F1-score, and Confusion Matrix.
+**Input:**  
+Sepal Length: 5.1 cm  
+Sepal Width: 3.5 cm  
+Petal Length: 1.4 cm  
+Petal Width: 0.2 cm
+
+**Output:**  
+Predicted Iris Species: Setosa
+
+## What I would improve next
+
+- Experiment with additional classification algorithms such as Random Forest, SVM, and KNN.
+- Perform hyperparameter tuning to improve model performance.
+- Apply cross-validation for more reliable evaluation.
+- Deploy the trained model through a simple web application.
